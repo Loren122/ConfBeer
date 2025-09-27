@@ -17,9 +17,9 @@ export async function initDb() {
     );
   `);
 
-  const count = await db.getFirstAsync<{ total: number }>(
-    "SELECT COUNT(*) as total FROM conferencias"
-  );
+//   const count = await db.getFirstAsync<{ total: number }>(
+//     "SELECT COUNT(*) as total FROM conferencias"
+//   );
 
 //   if (count?.total === 0) {
     const conferencias = [
